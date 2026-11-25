@@ -1,6 +1,6 @@
 # Real-time Updates in Blazor WebAssembly App using SignalR
 
-A full-stack Blazor WebAssembly application demonstrating real-time appointment scheduling with instant synchronization across multiple clients using [SignalR](https://learn.microsoft.com/aspnet/core/signalr) and [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler) components.
+A full-stack Blazor WebAssembly application demonstrating real-time appointment scheduling with instant synchronization across multiple clients using [SignalR](https://learn.microsoft.com/aspnet/core/signalr) and [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler) components.
 
 ![Blazor Scheduler with SignalR working](blazor-scheduler.gif)
 
@@ -62,6 +62,5 @@ cd real-time-updates-in-a-blazor-webassembly-application-using-signalr
 
 ## References
 
-- [SignalR documentation](https://learn.microsoft.com/aspnet/core/signalr)
-- [Blazor Scheduler documentation](https://blazor.syncfusion.com/documentation/scheduler/getting-started-webapp)
-- [Real-time ASP.NET Core applications with SignalR](https://learn.microsoft.com/aspnet/core/signalr/introduction)
+- [Blazor Scheduler documentation](https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-webapp)
+- [Real-time ASP.NET Core applications with SignalR](https://learn.microsoft.com/en-gb/aspnet/core/signalr/introduction?view=aspnetcore-11.0)
